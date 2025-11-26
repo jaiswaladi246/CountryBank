@@ -1,11 +1,11 @@
 server:
   port: 8000
 spring:
-#  datasource:
-#    url: jdbc:postgresql://localhost:5432/country_bank
-#    username: postgres
-#    password: Qwerty1
-#    driver: org.postgresql.Driver
+  datasource:
+  url: jdbc:postgresql://localhost:5432/country_bank
+  username: postgres
+   password: Qwerty1
+   driver: org.postgresql.Driver
   thymeleaf:
     cache: false
     prefix: classpath:/static/
